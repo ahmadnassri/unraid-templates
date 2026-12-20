@@ -16,7 +16,7 @@ Visual Studio Code Server can be installed everywhere and easily used through a 
   </Overview>
   <Category>Tools: Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
-  <Icon>https://code.visualstudio.com/apple-touch-icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ahmadnassri/unraid-templates/master/images/template-icon-2.png</Icon>
   <ExtraParams>--cap-add=IPC_LOCK --hostname vscode</ExtraParams>
   <PostArgs/>
   <CPUset/>

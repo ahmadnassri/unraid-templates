@@ -14,7 +14,7 @@ Verdaccio is a simple, zero-config-required local private NPM registry. No need 
   </Overview>
   <Category>Tools: Productivity:</Category>
   <WebUI>http://[IP]:[PORT:4873]</WebUI>
-  <Icon>https://verdaccio.org/img/logo/uk/verdaccio-tiny-uk-no-bg.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ahmadnassri/unraid-templates/master/images/template-icon.png</Icon>
   <ExtraParams/>
   <DonateText>Buy me a coffee</DonateText>
   <DonateLink>https://github.com/sponsors/ahmadnassri</DonateLink>
